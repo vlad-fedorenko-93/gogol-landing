@@ -16,6 +16,14 @@ document.addEventListener("DOMContentLoaded", (event) => {
       let split = new SplitText("#title", {
         type: "lines",
         mask: "lines",
+        autoSplit: true,
+        onSplit(self) {
+          gsap.set(self.lines, { boxSizing: "border-box" });
+          return gsap.from(self.lines, {
+            yPercent: 100,
+            stagger: 0.1
+          });
+        }
       });
 
       gsap.set("#hero-image", {
