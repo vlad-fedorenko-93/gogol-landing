@@ -94,16 +94,15 @@
 }
 
 .hero-headline {
-  font-size: 72px;
+  font-size: 80px;
   width: 1200px;
   line-height: 1.1;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  /* letter-spacing: 0em; */
+  /* text-transform: uppercase; */
   text-align: center;
   color: var(--brown-300);
   z-index: 100;
   font-family: "KyivTypeSerif-Regular2";
-  letter-spacing: 0.05em;
 }
 
 @media (max-width: 1024px) {
